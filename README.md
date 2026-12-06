@@ -84,13 +84,15 @@ We thank the authors and contributors of the following open-source projects:
 If you find our work useful, please cite:
 
 ```bibtex
-@misc{ong2026atlas,
-  title={ATLAS Navigator: Active Task-driven LAnguage-embedded Gaussian Splatting},
-  author={Dexter Ong and Yuezhan Tao and Varun Murali and Igor Spasojevic and Vijay Kumar and Pratik Chaudhari},
-  year={2025},
-  eprint={2502.20386},
-  archivePrefix={arXiv},
-  primaryClass={cs.RO},
-  url={https://arxiv.org/abs/2502.20386},
+@article{ong2026atlas,
+  author={Ong, Dexter and Tao, Yuezhan and Murali, Varun and Spasojevic, Igor and Kumar, Vijay and Chaudhari, Pratik},
+  journal={IEEE Transactions on Field Robotics}, 
+  title={ATLAS Navigator: Active Task-Driven LAnguage-Embedded Gaussian Splatting}, 
+  year={2026},
+  volume={3},
+  number={},
+  pages={842-860},
+  keywords={Modeling;Robots;Timing;Planning;Navigation;Conferences;Distance measurement;Computers;Trees (botanical);Vegetation;Autonomous navigation;field robots;semantic scene understanding},
+  doi={10.1109/TFR.2026.3732100}
 }
 ```
